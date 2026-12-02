@@ -8,4 +8,5 @@
 - Common Tables Expressions(CTEs)
 - Data Aggregation and Filtering  
 
+[sql_load](https://github.com/celine135/SQL_PROJECT_DATA_JOB_ANALYSIS/tree/main/sql_load)  
 [project_sql](https://github.com/celine135/SQL_PROJECT_DATA_JOB_ANALYSIS/tree/main/project_sql)
